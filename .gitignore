@@ -1,0 +1,24 @@
+# Secrets: never commit API keys
+.env
+.env.*
+*.key
+*secret*
+api_key*
+
+# Python
+__pycache__/
+*.pyc
+
+# Build and run outputs (large; final reports are copied into results/)
+build/
+runs/
+rtl_gen/*.log
+*.odb
+*.spef
+*.ext
+*.guide
+sw/tests.hex
+
+# Local EDA install
+bin/micromamba
+.mamba/
